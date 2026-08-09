@@ -23,7 +23,7 @@ Two workflows do the publishing, and there is no manual deploy path.
 | Workflow | Trigger | What it does |
 | --- | --- | --- |
 | `.github/workflows/deploy.yml` | push to `main`, manual dispatch | Builds with `--check`, writes a size report to the run summary, uploads the Pages artifact and deploys it |
-| `.github/workflows/check.yml` | pull requests, manual dispatch | Same build on Node 18, 20 and 22, plus a grep for unfinished `TKTK` markers |
+| `.github/workflows/check.yml` | pull requests, manual dispatch | Same build on Node 20, 22 and 24, plus a grep for unfinished `TKTK` markers |
 
 The deploy job takes `pages: write` and `id-token: write`; the build job runs with
 read-only permissions. A `concurrency: pages` group means two quick pushes cannot
