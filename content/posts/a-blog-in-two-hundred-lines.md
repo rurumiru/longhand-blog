@@ -3,6 +3,9 @@ title: A blog in two hundred lines
 date: 2026-07-28
 summary: What is left of a static site generator once you remove everything you were never going to use.
 tags: [tools, javascript]
+cover: /assets/images/typewriter.jpg
+coverAlt: A vintage black typewriter with a sheet of paper in the roller, photographed from above on white
+coverCredit: Photograph by Florian Klauer, CC0
 ---
 
 I have rebuilt this site four times. Twice on a framework, once on a generator with

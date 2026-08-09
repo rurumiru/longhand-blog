@@ -3,6 +3,9 @@ title: In defence of plain text
 date: 2026-04-21
 summary: Notes are only useful if you can still open them. Everything else about a note-taking system is negotiable.
 tags: [writing, tools]
+cover: /assets/images/pen.jpg
+coverAlt: A fountain pen nib resting on a line of handwriting in a notebook
+coverCredit: Photograph by Aaron Burden, CC0
 ---
 
 I have lost notes to three applications. One shut down with ninety days' warning,

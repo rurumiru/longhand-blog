@@ -3,6 +3,9 @@ title: Measure, and the space between
 date: 2026-06-16
 summary: Line length is the setting that decides whether people finish reading. Everything else is decoration on top of it.
 tags: [typography, reading]
+cover: /assets/images/typebars.jpg
+coverAlt: Close-up of the typebars of a typewriter in black and white
+coverCredit: Photograph by Jason Yu, CC0
 ---
 
 If you only get one typographic decision right on a page of text, make it the

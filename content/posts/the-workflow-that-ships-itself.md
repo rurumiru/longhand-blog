@@ -3,6 +3,9 @@ title: The workflow that ships itself
 date: 2026-05-30
 summary: One runner, two jobs, and no deploy step I have to remember. Notes from moving this site onto a CI pipeline.
 tags: [ci, github, deployment]
+cover: /assets/images/press.jpg
+coverAlt: The inking mechanism of a modern printing press over a stack of paper
+coverCredit: Photograph by André Robillard, CC0
 ---
 
 For a year I published this site by running a build and dragging a folder. It
