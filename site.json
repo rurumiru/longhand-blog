@@ -1,0 +1,9 @@
+{
+  "title": "Longhand",
+  "description": "Notes on building small software by hand: plain files, short scripts, slow decisions.",
+  "url": "https://rurumiru.github.io/longhand-blog",
+  "base": "/longhand-blog",
+  "intro": "A notebook about making small things carefully — text files, typography, build steps you can read in one sitting, and the occasional argument for doing less.",
+  "footer": "Written in markdown, built by a script in this repository, published on every push.",
+  "repo": "https://github.com/rurumiru/longhand-blog"
+}

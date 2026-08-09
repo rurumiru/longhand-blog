@@ -1,0 +1,32 @@
+name: Check
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Front matter and links
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node: ['18', '20', '22']
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+
+      - name: Build and validate
+        run: node build.mjs --check
+
+      - name: Fail on draft markers
+        run: |
+          if grep -rn "TKTK" content/; then
+            echo "::error::Unfinished placeholder left in a post"
+            exit 1
+          fi
